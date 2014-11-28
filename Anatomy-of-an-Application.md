@@ -1,0 +1,1 @@
+This page explains how applications in THINKer come together.
