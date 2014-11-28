@@ -3,3 +3,4 @@ The THINKer Framework is designed for rapid web application development in PHP f
 ## Subsections
 * [Features](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Features)
 * [Definitions](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Definitions)
+* [Composer](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Composer)
