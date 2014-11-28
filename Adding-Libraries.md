@@ -3,8 +3,9 @@ Adding a new library to your project is incredibly simple using Composer. The fo
 1. Open composer.json
 2. Under the "require" section, add a new line with the following format:
   * "{Library Name}": "{version}"
-    * This information will come from the installation instructions for the library you're attempting to install
-    * You can also search for the library on [Packagist](https://packagist.org/)
+    * Ensure you add a comma on the previous line if another package has been specified
+  * This information will come from the installation instructions for the library you're attempting to install
+  * You can also search for the library on [Packagist](https://packagist.org/)
 3. Save the modified composer.json
 4. Run `composer install` from your Terminal
 
