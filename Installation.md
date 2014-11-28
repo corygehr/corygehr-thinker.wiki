@@ -5,44 +5,31 @@
 
 # Configuration
 
-There are two primary configuration files, located in app/config:
+There are two primary configuration files, located in shared/config:
 
 * system.ini
   * Contains the core system configuration information
 * database.ini
-  * Contains connection information for all databases used by the application
+  * Contains connection information for databases used by every application
 
 ## system.ini
 
 Below are all of the configuration options for *system.ini*:
 
-* thinker_general
-  * General Configuration Options
-    * base_url
-      * The primary URL, which doesn't include 'http'
-      * Ex: localhost:8000
-    * use_ssl
-      * Tells if the site should use SSL 
-      * true/false
+* core
+  * Primary System Configuration Options
+    * application
+      * The default application to load.
+      * Ex. thinkerfw
     * environment
       * Application environment
       * Ex: Test, Production, Staging
-    * default_section
-      * Default section to load, if none is specified in the URL
-      * Ex: Welcome
-    * session_class
-      * Session file to use
-      * Ex: Open
-* thinker_view
-  * View settings
-    * default_view
-      * View class to use
-      * Ex: html, json, xml
-* thinker_view-html
-  * Settings specific to the 'html' view
-    * template
-      * Template to use
-      * Ex: sample
+* applications
+  * This is where you register every application being used by the framework, along with its entry point. The entry point is typically the domain or IP address which selects the application, and the right side of the '=' is the name of the directory where the application resides within the framework's root.
+  * In most cases, you'll just have one application. The only time you'll want more than one is if you want an additional application which shares much of the functionality as the original, but you want to access it differently (ex. a site that has an internal and external portal).
+  * Ex.
+    * localhost = thinkerfw-internal
+    * localhost:8000 = thinkerfw-external
 
 ## database.ini
 
