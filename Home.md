@@ -1,3 +1,14 @@
 # THINKer Framework Wiki
 
-Welcome to the thon-thinker wiki! Its contents serve as a reference for utilizing the framework itself.
+Welcome to the THINKer Framework wiki! Its contents serve as a reference for utilizing the framework itself. If you are looking for documentation on the thon-thinker-lib libraries which accompany this framework, you can find it in the [THINKer Library wiki](https://github.com/penn-state-dance-marathon/thon-thinker-lib/wiki).
+
+## Table of Contents
+
+1. [Overview]()
+  * [Features]()
+  * [Definitions]()
+2. [Getting Started]()
+  * [Installation](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Installation)
+    * [Configuration](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Installation#Configuration)
+  * [Creating your first application]()
+3. [Further Reading]()
