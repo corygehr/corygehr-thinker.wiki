@@ -14,6 +14,8 @@ There are two primary configuration files, located in shared/config:
 
 Each of these has a 'configtemplate' to accompany it in this directory, which can be used as a fallback or to customize your installation further.
 
+Additionally, each application has its own configuration file called 'application.ini' as well as a separate 'database.ini' file for database connections that should only be used by that particular application. These are located in the 'config' directory in the application root.
+
 ## system.ini
 
 Below are all of the configuration options for *system.ini*:
@@ -58,3 +60,30 @@ Each bracketed section in the ini is considered a separate connection. All datab
   * Automatically connect to this database on page load
   * true/false
   * Use this if the database connection needs to be used by a majority of the pages on the site
+
+##application.ini
+
+Application-specific settings
+
+* general
+  * General application settings
+  * directory
+    * Name of the directory containing the application
+  * namespace
+    * Namespace used by the application
+  * base_url
+    * Base URL of the application, used when creating URLs for it
+  * use_ssl
+    * HTTP/S setting. Application uses HTTPS when true
+  * default_section
+    * Section to load by default when none is specified in the URL
+  * session_class
+    * Class to use for Session Handling
+* view
+  * Application view settings
+  * default_view
+    * Default View class to use
+* view-html
+  * Html view settings
+  * template
+    * Html template to use for the application
