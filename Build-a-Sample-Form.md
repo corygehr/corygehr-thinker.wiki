@@ -1,5 +1,7 @@
 This is the main tutorial for the THINKer Framework. _It may take up to 30 minutes to complete._
 
+It assumes that you have a general knowledge of PHP and MySQL. You should already have [XAMPP](https://www.apachefriends.org/index.html) or another program installed to be your web server and database. I recommend installing [MySQL Workbench](http://www.mysql.com/products/workbench/) for database design.
+
 Let's start off development by creating a form to register an Organization for THON. There are many steps involved in this process:
 
 1. Determine what data you need to collect
@@ -11,7 +13,20 @@ Let's start off development by creating a form to register an Organization for T
 
 ####1. Determine What Data You Need To Collect
 
+The first step in any project of this type is figuring out exactly what you should be collecting. For our purposes, you need to grab the following items:
+
+* Organization Name
+* Organization Type
+  * This can be: Independent Couple, General, Special Interest, or Greek
+* Primary Contact Name
+* Primary Contact Email
+* Primary Contact Phone Number
+
+It's also always a good idea to record the date/time of when the submission was made, along with when it was last updated. We also want to have our own space to record our comments and whether or not we're accepting the submission.
+
 ####2. Build the Database Tables(s)
+
+
 
 ####3. Create the Model(s)
 
