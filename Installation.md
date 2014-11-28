@@ -12,6 +12,8 @@ There are two primary configuration files, located in shared/config:
 * database.ini
   * Contains connection information for databases used by every application
 
+Each of these has a 'configtemplate' to accompany it in this directory, which can be used as a fallback or to customize your installation further.
+
 ## system.ini
 
 Below are all of the configuration options for *system.ini*:
