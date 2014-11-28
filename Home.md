@@ -22,4 +22,4 @@ Welcome to the THINKer Framework wiki! Its contents serve as a reference for uti
 5. [Further Reading](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Further-Reading)
 6. [Extras](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Extras)
   * [Creating Html Templates](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Creating-Html-Templates)
-7. [Known Issues](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Known-Issues)
+7. [Known Issues/FAQ](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Known-Issues-FAQ)
