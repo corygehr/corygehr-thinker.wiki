@@ -1,7 +1,26 @@
+# Installing the Server Applications
+
+###System Requirements
+
+THINKer has been tested with PHP 5.4 and above and MySQL 5.4 and above. It is platform independent.
+
+###Development Environments
+
+You will need a web and database server to develop using the THINKer Framework. For development environments, [XAMPP](https://www.apachefriends.org/index.html) is recommended as it provides lightweight Apache and MySQL server applications. Download and install it with Apache, PHP, and MySQL using all of the default settings. Note the installation directory (PCs are usually C:\xampp, Macs are /Applications/XAMPP/xamppfiles/). The web root for XAMPP installations is the 'htdocs' directory in there.
+
+###Production/Test Environments
+
+Your production and test environments should be identical, down to the specific versions of software you're using. In a tight-budget scenario you can get away with not having a test server, but it is highly recommended to have one. The different between the two instances is that Test should be running the development copy of your code, whereas the Production server should have the current stable release of your code.
+
+I recommend using the latest LTS build of Ubuntu Server running the most recent versions of Apache2 and MySQL Server. You can optimize them as needed - THINKer does not need any additional modules in its initial state.
+
+# Project Creation
+
 **If you're creating a brand-new application,** you must first install [Composer](https://getcomposer.org/). Then, navigate to your web root (wherever you store your web files) and run `composer create-project thon/thinker -s dev ./{applicationDirectoryName}`. This should automatically download the required libraries. Say 'yes' when it asks to remove the existing VCS.
 
-
 **If you're working an an existing project,** you can clone the repository locally, and then run `composer install` within the application's directory to download the necessary libraries.
+
+You will need to point your web server to at the 'www' directory inside of the framework's root directory, as this is where index.php lies.
 
 # Configuration
 
