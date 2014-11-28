@@ -13,6 +13,7 @@ Welcome to the THINKer Framework wiki! Its contents serve as a reference for uti
     * [Configuration](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Installation#Configuration)
   * [Build a Sample Form](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Build-a-Sample-Form)
 3. [Application Development](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Application-Development)
+  * [Anatomy of an Application](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Anatomy-of-an-Application)
   * [Handling Multiple Applications](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Handling-Multiple-Applications)
 5. [Libraries](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Libraries)
   * [Included Libraries](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Included-Libraries)
