@@ -8,6 +8,10 @@ The top-level directory, or folder, where your files are stored. In the case of 
 
 ###THINKer Specific
 
+####Application
+
+An instance of a site built with THINKer. You can have multiple sites hosted on a single instance of THINKer, but this is only recommended in few circumstances.
+
 ####Section
 
 Another word used for 'Controller'. These are the top-level categories of places on the site, like 'OrgManagement'.
