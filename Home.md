@@ -5,8 +5,8 @@ Welcome to the THINKer Framework wiki! Its contents serve as a reference for uti
 ## Table of Contents
 
 1. [Overview]()
-  * [Features]()
-  * [Definitions]()
+  * [Features](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Features)
+  * [Definitions](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Definitions)
   * [Composer](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Composer)
 2. [Getting Started]()
   * [Installation](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Installation)
