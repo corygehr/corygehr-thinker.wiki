@@ -1,6 +1,6 @@
 This is the main tutorial for the THINKer Framework. _It may take up to 30 minutes to complete._
 
-It assumes that you have a general knowledge of PHP and MySQL. You should already have [XAMPP](https://www.apachefriends.org/index.html) or another program installed to be your web server and database. I recommend installing [MySQL Workbench](http://www.mysql.com/products/workbench/) for database design.
+It assumes that you have a general knowledge of PHP and MySQL. You should already have [XAMPP](https://www.apachefriends.org/index.html) or another program installed to be your web server and database. I recommend installing [MySQL Workbench](http://www.mysql.com/products/workbench/) for database design. Follow the instructions on the [Installation](https://github.com/penn-state-dance-marathon/thon-thinker/wiki/Installation/) page of this wiki if you haven't already.
 
 Let's start off development by creating a form to register an Organization for THON. There are many steps involved in this process:
 
