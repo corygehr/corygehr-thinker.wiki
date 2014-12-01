@@ -101,6 +101,7 @@ This is just a sample provided purely as a tutorial. In a larger, well-designed 
 * primary_contact_username
   * VARCHAR(255)
   * This should technically match the data type in a 'users' table, and then a Foreign Key relationship would be specified on this column.
+  * Then, when writing queries, you add a JOIN so you can pull the user's email address and phone numbers (of course, this assumes there's already a corresponding value in the 'users' table).
 * created_timestamp
   * DATETIME
 * updated_timestamp
