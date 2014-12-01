@@ -111,6 +111,18 @@ This is just a sample provided purely as a tutorial. In a larger, well-designed 
 
 ####3. Create the Model(s)
 
+Models are very simple to create once you have a database table created, as they are just classes with private properties matching the names of each database column. The sample Model for OrganizationSignup is below:
+
+In most cases, you would then create 'get' and 'set' functions for each value (for example, 'getOrganizationName()' and 'setApproval()'), but THINKer implements the magic methods __get() and __set() so you don't need to do this. So, if I wanted to get the 'organization_name' column, I would call:
+
+`$signupObject->__get('organization_name');`
+
+Similarly, I would update the 'approved' value doing the following:
+
+`$signupObject->__set('approved', 1);`
+
+(These examples assume that $signupObject is an instantiated OrganizationSignup object)
+
 ####4. Create a Controller
 
 ####5. Build the View Components
