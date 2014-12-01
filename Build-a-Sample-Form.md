@@ -139,6 +139,25 @@ Similarly, I would update the 'approved' value doing the following:
 
 ####6. Test the Project
 
+ALWAYS ALWAYS ALWAYS test each part of the project thoroughly. The following sections should be followed for any feature added to your application
+
+#####Smoke Testing
+
+Smoke Testing is simply using the application as a user would in order to find the obvious or non-obvious bugs. You can log bugs based on usability issues or technical issues (remember that if the user has a hard time using the system, it defeats the purpose of having it in the first place!). Consider the following:
+
+1. What are the edge cases?
+  * Edge cases are extreme examples of behavior that could break the system
+  * For example, what if a user needs a value that would fall outside the boundaries of the data type length?
+    * This more occurs in the thought process of creating the table, but it's something to consider. You can't really correct this at the time of submission so you just have to fix this as it comes up.
+2. Where could a user possibly screw something up?
+  * Have you compensated for this?
+  * Have you given them a way to correct this action?
+    * Sometimes this isn't necessary
+
+#####Unit Testing
+
+Additionally, you need to write unit tests for each function of your controller and model to ensure that functionality isn't broken when making changes in the future.
+
 ####Final Notes
 
 In practice, this could work if you only plan on having a few small sign-up forms here and there, but over time, creating new Models and Controllers for different submission forms becomes tedious and can add a lot of crud to an application. The material presented in this tutorial is helpful to gain an understanding of the different features of THINKer, but if your aim is a bunch of submission forms then you're better off creating your own form builder (not covered in this wiki).
