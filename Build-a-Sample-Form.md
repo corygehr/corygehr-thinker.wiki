@@ -77,6 +77,10 @@ Now, we need to actually create the table. Each column has its own unique name, 
   * VARCHAR(255)
 * primary_contact_phone
   * VARCHAR(255)
+* comments
+  * TEXT
+* approved
+  * TINYINT(1)
 * created_timestamp
   * DATETIME
 * updated_timestamp
@@ -102,6 +106,10 @@ This is just a sample provided purely as a tutorial. In a larger, well-designed 
   * VARCHAR(255)
   * This should technically match the data type in a 'users' table, and then a Foreign Key relationship would be specified on this column.
   * Then, when writing queries, you add a JOIN so you can pull the user's email address and phone numbers (of course, this assumes there's already a corresponding value in the 'users' table).
+* comments
+  * TEXT
+* approved
+  * TINYINT(1)
 * created_timestamp
   * DATETIME
 * updated_timestamp
@@ -112,6 +120,8 @@ This is just a sample provided purely as a tutorial. In a larger, well-designed 
 ####3. Create the Model(s)
 
 Models are very simple to create once you have a database table created, as they are just classes with private properties matching the names of each database column. The sample Model for OrganizationSignup is below:
+
+`(code sample goes here)`
 
 In most cases, you would then create 'get' and 'set' functions for each value (for example, 'getOrganizationName()' and 'setApproval()'), but THINKer implements the magic methods __get() and __set() so you don't need to do this. So, if I wanted to get the 'organization_name' column, I would call:
 
