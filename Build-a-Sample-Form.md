@@ -133,6 +133,17 @@ Similarly, I would update the 'approved' value doing the following:
 
 (These examples assume that $signupObject is an instantiated OrganizationSignup object)
 
+Additionally, you'll need to create functions to handle creation, updating, and deleting these objects. To be consistent with RESTful API commands, these should be named in conjunction with those commands.
+
+* GET (get())
+  * Retrieve all properties associated with an entity
+* PUT (put())
+  * Updates one or more properties with an entity
+* POST (post())
+  * Creates a new entity
+* DELETE (delete())
+  * Removes an entity
+
 ####4. Create a Controller
 
 ####5. Build the View Components
