@@ -146,6 +146,10 @@ Additionally, you'll need to create functions to handle creation, updating, and 
 
 ####4. Create a Controller
 
+####5. Build the View Components
+
+####6. Test the Project
+
 When you've finished your controller, you can call it using the following URL pattern:
 
 `http://{yourBaseDomain}/?s=OrgSignup&su=add`
@@ -156,11 +160,7 @@ Note that in Apache, you can do URL rewriting so that the URL could be more like
 
 But this isn't covered here.
 
-####5. Build the View Components
-
-####6. Test the Project
-
-ALWAYS ALWAYS ALWAYS test each part of the project thoroughly. The following sections should be followed for any feature added to your application
+ALWAYS ALWAYS ALWAYS test each part of the project thoroughly. The following sections should be followed for any feature added to your application:
 
 #####Smoke Testing
 
