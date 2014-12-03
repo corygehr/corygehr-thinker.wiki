@@ -10,6 +10,10 @@ Go to the [Composer website](https://getcomposer.org/) and download the appropri
 
 Composer is used through a terminal (either Command Prompt on a Windows machine, or Terminal on Unix-based machines like Mac OS X or Linux distributions). You need to navigate to the directory containing the 'composer.json' file, which is typically in your project's root directory. All composer commands are preceded by `composer`, so if you wanted to call the 'install' command, you would type `composer install` into your Terminal and hit Enter.
 
+####Note for Macs/Linux
+
+There doesn't appear to be any consistency here with how you call composer. Sometimes you can call it as `php composer.phar {command}` or just `php composer {command}`. This appears to depend on how you install it, but even then the result isn't always quite right. From here on out when you see composer commands, make sure you're using the correct pattern for your setup.
+
 ###composer.json
 
 composer.json is a JSON-formatted file that contains all of the instructions specific to your project. Many of these fields describe your project, while others help manage the libraries you're utilizing. The [Composer Documentation](https://getcomposer.org/doc/01-basic-usage.md) outlines all possible fields.
