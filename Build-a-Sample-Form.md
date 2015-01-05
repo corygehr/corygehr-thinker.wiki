@@ -121,7 +121,142 @@ This is just a sample provided purely as a tutorial. In a larger, well-designed 
 
 Models are very simple to create once you have a database table created, as they are just classes with private properties matching the names of each database column. The sample Model for OrganizationSignup is below:
 
-`(code sample goes here)`
+`<?php`
+`	/**`
+`	 * models/OrganizationSignup.php`
+`	 * OrganizationSignup Class`
+`	 *`
+`	 * @author Cory Gehr`
+`	 */`
+``
+`namespace SampleApp;`
+``
+`class OrganizationSignup extends \Thinker\Framework\Model `
+`{`
+`	// Specify each field expected`
+`	private $id;`
+`	private $organization_name;`
+`	private $organization_type;`
+`	private $primary_contact_name;`
+`	private $primary_contact_email;`
+`	private $primary_contact_phone;`
+`	private $comments;`
+`	private $approved;`
+`	private $created_timestamp;`
+`	private $updated_timestamp;`
+`	private $deleted_timestamp;`
+``
+`	/**`
+`	 * __construct()`
+`	 * Constructor for the OrganizationSignup class`
+`	 *`
+`	 * @access public`
+`	 * @param int $id ID of the Organization Signup Object`
+`	 */`
+`	public function __construct($id)`
+`	{`
+`		global $_DB;`
+``
+`		// Ensure we were given an ID before we attempt to create the object`
+`		if($id)`
+`		{`
+`			// Query the database for the specified row`
+`			$query = "SELECT id, organization_name, organization_type, `
+`					  primary_contact_name, primary_contact_email,` 
+`					  primary_contact_phone, comments, approved, `
+`					  created_timestamp, updated_timestamp, `
+`					  deleted_timestamp `
+`					  FROM organization_signups `
+`					  WHERE id = :id `
+`					  LIMIT 1";`
+`			$params = array(':id' => $id);`
+``
+`			$result = $_DB['database']->doQueryOne($query, $params);`
+``
+`			if($result)`
+`			{`
+`				// Load data into object`
+`				// This is a short way to automatically load database columns `
+`				// into the proper local object`
+`				foreach($result as $name => $val)`
+`				{`
+`					$this->{$name} = $val;`
+`				}`
+`			}`
+`			else`
+`			{`
+`				trigger_error("Unable to load OrganizationSignup row with ID $id.");`
+`			}`
+`		}`
+`		else`
+`		{`
+`			trigger_error("No ID specified for the OrganizationSignup object to be instantiated from the database.");`
+`		}`
+`	}`
+``
+`	/**`
+`	 * create()`
+`	 * Creates a new OrganizationSignup entry in the database`
+`	 *`
+`	 * @access public`
+`	 * @static`
+`	 * @param string $organization_name Name of the Organization`
+`	 * @param string $organization_type Organization Type`
+`	 * @param string $primary_contact_name Name of Organization Primary Contact`
+`	 * @param string $primary_contact_email Email Address of Primary Contact`
+`	 * @param string $primary_contact_phone Phone Number of Primary Contact`
+`	 * @return int ID of the new OrganizationSignup entry`
+`	 */`
+`	public static function create($organization_name, $organization_type, $primary_contact_name, $primary_contact_email, $primary_contact_phone)`
+`	{`
+`		global $_DB;`
+``
+`		$query = "INSERT INTO organization_signups(organization_name, `
+`				  organization_type, primary_contact_name, `
+`				  primary_contact_email, primary_contact_phone, `
+`				  created_timestamp) `
+`				  VALUES (:organization_name, :organization_type, `
+`				  :primary_contact_name, :primary_contact_email, `
+`				  :primary_contact_phone, NOW())";`
+`		$params = array(':organization_name' => $organization_name, ':organization_type' => `
+`						$organization_type, ':primary_contact_name' => $primary_contact_name, `
+`						':primary_contact_email' => $primary_contact_email, `
+`						':primary_contact_phone' => $primary_contact_phone);`
+``
+`		if($_DB['database']->doQuery($query, $params))`
+`		{`
+`			return $_DB['database']->lastInsertId();`
+`		}`
+`		else`
+`		{`
+`			trigger_error("Unable to create the OrganizationSignup entry in the database.");`
+`			return false;`
+`		}`
+`	}`
+``
+`	/**`
+`	 * delete()`
+`	 * Deletes an OrganizationSignup entry in the database`
+`	 *`
+`	 * @access public`
+`	 * @static`
+`	 * @param int $id OrganizationSignup ID`
+`	 * @return boolean True on Success, False on Failure`
+`	 */`
+`	public static function delete($id)`
+`	{`
+`		global $_DB;`
+``
+`		$query = "UPDATE organization_signups `
+`				  SET deleted_timestamp = NOW()` 
+`				  WHERE id = :id `
+`				  LIMIT 1":`
+`		$params = array(':id' => $id);`
+``
+`		return $_DB['database']->doQuery($query, $params);`
+`	}`
+`}`
+`?>`
 
 In most cases, you would then create 'get' and 'set' functions for each value (for example, 'getOrganizationName()' and 'setApproval()'), but THINKer implements the magic methods __get() and __set() so you don't need to do this. So, if I wanted to get the 'organization_name' column, I would call:
 
