@@ -281,6 +281,77 @@ Additionally, you'll need to create functions to handle creation, updating, and 
 
 ####4. Create a Controller
 
+From the MVC pattern, the Controller is where all of the actions fall together. If something needs to be created, the controller will kick off that action. Need to delete something? Controllers make that happen to! We call controllers 'Sections' in THINKer.
+
+In object-orientation, a Section is just another class with methods. The methods in a Section class are called 'SubSection'. In terms of a web page, you can think of these SubSections as different pages themselves (but the presentation logic comes in the view).
+
+Below is a sample controller:
+
+<?php
+	/**
+	 * Sample.php
+	 * Contains the Class for the Sample Controller
+	 *
+	 * @author Cory Gehr
+	 */
+
+namespace SampleApp;
+
+class Sample extends \Thinker\Framework\Controller
+{
+	/**
+	 * defaultSubsection()
+	 * Returns the default subsection for this Controller
+	 *
+	 * @access public
+	 * @static
+	 * @return string Subsection Name
+	 */
+	public static function defaultSubsection()
+	{
+		return 'info';
+	}
+
+	/**
+	 * info()
+	 * Passes data back for the 'info' subsection
+	 *
+	 * @access public
+	 */
+	public function info()
+	{
+		// Create a SampleObj object and play with it a bit
+		$myMessage = "This is a test of the THINKer Framework.";
+
+		$NewObject = new \SampleObj($myMessage);
+
+		$this->set('message1', $NewObject->getMessage());
+
+		$newMessage = "This is a test of the THINKer Framework's object handling capabilities.";
+
+		$NewObject->setMessage($newMessage);
+
+		$this->set('message2', $NewObject->getMessage());
+	}
+
+	/**
+	 * test()
+	 * Passes data back for the 'test' subsection
+	 *
+	 * @access public
+	 */
+	public function test()
+	{
+		
+	}
+}
+?>
+
+Here's what's going on in this controller:
+* The defaultSubsection() function returns the name of the SubSection that should be loaded if none is specified in the URL (more on this later). Usually you'll just return a string here.
+* info() is the first SubSection function. Here, we're creating an instance of a SampleObj model and calling its methods. $this->set() is a function used to pass data back to the View layer of the application. We can see how this works in the next section, but for now, all you need to know is that if you need to output a piece of data, you'll use this function.
+* test() is another SubSection, but notice how there is nothing in the function. This page is purely HTML and doesn't require additional data or function to be displayed, however, the function still needs to be declared so the framework understands it's a valid call.
+
 ####5. Build the View Components
 
 ####6. Test the Project
